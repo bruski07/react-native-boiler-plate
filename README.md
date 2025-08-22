@@ -83,7 +83,7 @@ Follow the steps below to set up and run the project locally.
 Clone the boilerplate to your local machine:
 
 ```bash
-git clone https://github.com/moinBukhari147/react-native-boiler-plate.git
+git clone https://github.com/bruski07/react-native-boiler-plate.git
 cd your-repo-name
 ```
 
